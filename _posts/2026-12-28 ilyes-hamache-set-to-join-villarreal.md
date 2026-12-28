@@ -2,7 +2,7 @@
 ---
 layout: post
 title: "Ilyes Hamache Set for Villarreal Move After Impressive Eredivisie Campaign"
-date: 2026-12-28 
+date: 2026-12-28 08:00:00 +0500
 img: 20261228ilyes_hamache.jpeg
 categories: [Algerian Football, Transfers]
 tags: [Ilyes Hamache, Villarreal, SC Cambuur, Eredivisie, La Liga, Transfers]
