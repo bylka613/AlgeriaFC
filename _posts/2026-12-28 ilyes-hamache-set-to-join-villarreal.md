@@ -8,7 +8,7 @@ categories: [Algerian Football, Transfers]
 tags: [Ilyes Hamache, Villarreal, SC Cambuur, Eredivisie, La Liga, Transfers]
 ---
 
-# Ilyes Hamache Set for Villarreal Move After Impressive Eredivisie Campaign
+**Ilyes Hamache Set for Villarreal Move After Impressive Eredivisie Campaign**
 
 Algerian winger **Ilyes Hamache** is reportedly set to join Spanish La Liga side **Villarreal CF** following an impressive first half of the season with Dutch club **SC Cambuur**.
 
